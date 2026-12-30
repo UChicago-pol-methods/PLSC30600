@@ -28,3 +28,9 @@
 *concordance.tex
 readings
 .claude/settings.local.json
+
+# Local slide comparisons, build dependencies and the cached LaLonde data
+/slides/excluded/
+/slides/.build/
+/data/lalonde.RData
+planning
